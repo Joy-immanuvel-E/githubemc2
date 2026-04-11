@@ -1,0 +1,15 @@
+git add . 
+git commit -m "kdchiuhc"
+git push origin any git branch
+
+
+git pull
+
+
+create new branch 
+    git branch branch name
+
+git checkout branch name 
+
+    ithu entha branch kulla poganum nu nanakiromo athukulla poganum
+    
